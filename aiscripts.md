@@ -1,14 +1,14 @@
 # Contents
 <details>
-<summary>aiscripts.xsd</summary>
+<summary>[[aiscripts.xsd]]</summary>
 </details>
 
 <details>
 <summary>boarding.x.xml</summary>
 
-* boarding.pod.return.xml
+* [[boarding.pod.return.xml]]
 
-* boarding.pod.xml
+* [[boarding.pod.xml]]
 
 </details>
 
