@@ -39,3 +39,6 @@
 * [Exporting / Importing in Blender](https://forum.egosoft.com/viewtopic.php?f=181&t=404786)
 * (XR) [Working with custom 3D models](https://forum.egosoft.com/viewtopic.php?t=376472)
 * (XR) [.xmf/.xac <-> .dae converter](https://forum.egosoft.com/viewtopic.php?t=360045)
+* [Enabling Debugtext](https://forum.egosoft.com/viewtopic.php?f=181&t=404557)
+* [Getting Started: Tools, Scripting and Modding](https://forum.egosoft.com/viewtopic.php?f=181&t=402452)
+* (XR) [XML Patch Guide](https://forum.egosoft.com/viewtopic.php?t=354310)
