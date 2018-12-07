@@ -1,6 +1,6 @@
 # Overview
 TODO: write an overview xD
-# Contents
+# Files
 <details><summary>fx</summary>
 <ul><details><summary>[[weaponFx]]</summary>
 <ul>[[macros (bullet)]]
@@ -8,3 +8,4 @@ TODO: write an overview xD
 </details>
 <br/>
 TODO: The rest of the owl
+# Notes
