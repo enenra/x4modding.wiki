@@ -12,8 +12,11 @@
 
 <details>
 <summary>build.x.xml</summary>
-build.buildstorage.xml
-build.shiptrader.xml
+
+* build.buildstorage.xml
+
+* build.shiptrader.xml
+
 </details>
 
 * drone.pickup.xml
