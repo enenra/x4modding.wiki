@@ -1,0 +1,7 @@
+Cat and Date files are the primary Archive files for X4 and older X Titles.
+
+In their current iteration the .dat File contains the Data of all files concentrated together. The .cat has the file paths and names, the edit date (in UNIX time)
+
+
+
+arriving at my station, will continue writing later.
