@@ -15,32 +15,32 @@
 <details>
 <summary>build.x.xml</summary>
 
-* build.buildstorage.xml
+* [[build.buildstorage.xml]]
 
-* build.shiptrader.xml
+* [[build.shiptrader.xml]]
 
 </details>
 
 <details>
-<summary>drone.pickup.xml</summary>
+<summary>[[drone.pickup.xml]]</summary>
 </details>
 
 <details>
-<summary>engineer.ai.xml</summary>
+<summary>[[engineer.ai.xml]]</summary>
 </details>
 
 <details>
 <summary>fight.x.xml</summary>
 
-* fight.attack.object.bigtarget.xml
+* [[fight.attack.object.bigtarget.xml]]
 
-* fight.attack.object.capital.xml
+* [[fight.attack.object.capital.xml]]
 
-* fight.attack.object.fighter.xml
+* [[fight.attack.object.fighter.xml]]
 
-* fight.attack.object.medium.xml
+* [[fight.attack.object.medium.xml]]
 
-* fight.attack.object.station.xml
+* [[fight.attack.object.station.xml]]
 
 </details>
 
