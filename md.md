@@ -147,6 +147,18 @@
 
 <details>
 <summary>[[PlacedObjects]]</summary>
+</details>
+
+<details>
+<summary>[[PlayerReputation]]</summary>
+</details>
+
+<details>
+<summary>[[Plot]]</summary>
+</details>
+
+<details>
+<summary>RML_*</summary>
 
 * [[RML_AchieveCoverage]]
 * [[RML_Acquire_Crew]]
@@ -201,20 +213,6 @@
 * [[RML_Transfer_Money]]
 * [[RML_Transport_Passengers]]
 * [[RML_Unlock_Crates]]
-</details>
-
-<details>
-<summary>[[PlayerReputation]]</summary>
-</details>
-
-<details>
-<summary>[[Plot]]</summary>
-</details>
-
-<details>
-<summary>RML_*</summary>
-
-
 </details>
 
 # Notes
