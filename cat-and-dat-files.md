@@ -36,6 +36,6 @@ Load order is:
 When installing manually install the X Rebirth Tools next to the Game directory (not inside) in a Folder usually named "X Rebirth Tools"
 create a new "extract X4.bat" file there with the content:
 
-`RD /S /Q "..\X4 Foundations\X4_extracted"
+```RD /S /Q "..\X4 Foundations\X4_extracted"
 mkdir "..\X4 Foundations\X4_extracted"
-XRcatTool.exe -in "..\X4 Foundations\01.cat" "..\X4 Foundations\02.cat" "..\X4 Foundations\03.cat" "..\X4 Foundations\04.cat" "..\X4 Foundations\05.cat" "..\X4 Foundations\06.cat" "..\X4 Foundations\07.cat" "..\X4 Foundations\08.cat" "..\X4 Foundations\09.cat" "..\X4 Foundations\10.cat" -out "..\X4 Foundations\X4_extracted"`
+XRcatTool.exe -in "..\X4 Foundations\01.cat" "..\X4 Foundations\02.cat" "..\X4 Foundations\03.cat" "..\X4 Foundations\04.cat" "..\X4 Foundations\05.cat" "..\X4 Foundations\06.cat" "..\X4 Foundations\07.cat" "..\X4 Foundations\08.cat" "..\X4 Foundations\09.cat" "..\X4 Foundations\10.cat" -out "..\X4 Foundations\X4_extracted"```
