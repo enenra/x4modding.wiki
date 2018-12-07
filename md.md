@@ -92,7 +92,7 @@
 </details>
 
 <details>
-<summary>[[LIB_*]]</summary>
+<summary>LIB_*</summary>
 
 * [[LIB_Create_Enemies]]
 * [[LIB_Create_Ships]]
@@ -129,7 +129,7 @@
 </details>
 
 <details>
-<summary>[[NPC_*]]</summary>
+<summary>NPC_*</summary>
 
 * [[NPC_FactionRepresentative]]
 * [[NPC_Instantiation]]
@@ -139,6 +139,82 @@
 * [[NPC_Shiptrader]]
 * [[NPC_State_Machines]]
 * [[NPC_UseCases]]
+</details>
+
+<details>
+<summary>[[Orders]]</summary>
+</details>
+
+<details>
+<summary>[[PlacedObjects]]</summary>
+
+* [[RML_AchieveCoverage]]
+* [[RML_Acquire_Crew]]
+* [[RML_Assign_Subordinate]]
+* [[RML_Board_Ship]]
+* [[RML_BuildStation]]
+* [[RML_Build_Object]]
+* [[RML_Capture]]
+* [[RML_ClaimPlot]]
+* [[RML_Collect_Crates]]
+* [[RML_Collect_Inventory]]
+* [[RML_Craft_Item]]
+* [[RML_Deliver_Crew]]
+* [[RML_Deliver_Fleet]]
+* [[RML_Deliver_Inventory]]
+* [[RML_Deliver_Units]]
+* [[RML_Deliver_Wares]]
+* [[RML_DeployInPlace]]
+* [[RML_Destroy_Components]]
+* [[RML_Destroy_Entities]]
+* [[RML_Destroy_Matching_Objects]]
+* [[RML_Destroy_RarelyOnSight]]
+* [[RML_Drop_Objects]]
+* [[RML_Escort_Convoy]]
+* [[RML_Find_Object]]
+* [[RML_Find_Resources]]
+* [[RML_Flight_Along_Path]]
+* [[RML_FlyTo]]
+* [[RML_Hack_Object]]
+* [[RML_Harvest_Resources]]
+* [[RML_JoinSubscription]]
+* [[RML_LargeSupply]]
+* [[RML_Long_Range_Scan]]
+* [[RML_Map_Space]]
+* [[RML_Patrol]]
+* [[RML_Pickup_Passengers]]
+* [[RML_Player_NPC_Patrol]]
+* [[RML_Protect_Object]]
+* [[RML_RepairObject]]
+* [[RML_RepairSignalLeaks]]
+* [[RML_Repeat_CustomEvent]]
+* [[RML_Reputation]]
+* [[RML_RescueShip]]
+* [[RML_RescueShip_2]]
+* [[RML_RetrieveItem]]
+* [[RML_Sabotage]]
+* [[RML_Scan]]
+* [[RML_Scan_Anomaly]]
+* [[RML_SupplyFactory]]
+* [[RML_Support_Invasion]]
+* [[RML_TrackShip]]
+* [[RML_Transfer_Money]]
+* [[RML_Transport_Passengers]]
+* [[RML_Unlock_Crates]]
+</details>
+
+<details>
+<summary>[[PlayerReputation]]</summary>
+</details>
+
+<details>
+<summary>[[Plot]]</summary>
+</details>
+
+<details>
+<summary>RML_*</summary>
+
+
 </details>
 
 # Notes
