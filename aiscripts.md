@@ -4,317 +4,317 @@
 </details>
 
 <details>
-<summary>boarding.x.xml</summary>
+<summary>boarding.x</summary>
 
-* [[boarding.pod.return.xml]]
+* [[boarding.pod.return]]
 
-* [[boarding.pod.xml]]
-
-</details>
-
-<details>
-<summary>build.x.xml</summary>
-
-* [[build.buildstorage.xml]]
-
-* [[build.shiptrader.xml]]
+* [[boarding.pod]]
 
 </details>
 
 <details>
-<summary>[[drone.pickup.xml]]</summary>
-</details>
+<summary>build.x</summary>
 
-<details>
-<summary>[[engineer.ai.xml]]</summary>
-</details>
+* [[build.buildstorage]]
 
-<details>
-<summary>fight.x.xml</summary>
-
-* [[fight.attack.object.bigtarget.xml]]
-
-* [[fight.attack.object.capital.xml]]
-
-* [[fight.attack.object.fighter.xml]]
-
-* [[fight.attack.object.medium.xml]]
-
-* [[fight.attack.object.station.xml]]
+* [[build.shiptrader]]
 
 </details>
 
 <details>
-<summary>interrupt.x.xml</summary>
+<summary>[[drone.pickup]]</summary>
+</details>
 
-* [[interrupt.attacked.xml]]
+<details>
+<summary>[[engineer.ai]]</summary>
+</details>
 
-* [[interrupt.changedsector.xml]]
+<details>
+<summary>fight.x</summary>
 
-* [[interrupt.disengage.xml]]
+* [[fight.attack.object.bigtarget]]
+
+* [[fight.attack.object.capital]]
+
+* [[fight.attack.object.fighter]]
+
+* [[fight.attack.object.medium]]
+
+* [[fight.attack.object.station]]
+
+</details>
+
+<details>
+<summary>interrupt.x</summary>
+
+* [[interrupt.attacked]]
+
+* [[interrupt.changedsector]]
+
+* [[interrupt.disengage]]
 
 
-* [[interrupt.foundabandonedship.xml]]
+* [[interrupt.foundabandonedship]]
 
-* [[interrupt.inspected.xml]]
+* [[interrupt.inspected]]
 
-* [[interrupt.job.remove.xml]]
+* [[interrupt.job.remove]]
 
-* [[interrupt.missilelock.xml]]
+* [[interrupt.missilelock]]
 
-* [[interrupt.npc.usecases.xml]]
+* [[interrupt.npc.usecases]]
 
-* [[interrupt.restock.xml]]
+* [[interrupt.restock]]
 
-* [[interrupt.scanned.xml]]
+* [[interrupt.scanned]]
 
-* [[interrupt.stoporder.xml]]
+* [[interrupt.stoporder]]
 
-* [[interrupt.targetinvalid.xml]]
+* [[interrupt.targetinvalid]]
 
 </details>
 
 
 <details>
-<summary>lib.x.xml</summary>
+<summary>lib.x</summary>
 
-* [[lib.ammo.configupdate.xml]]
+* [[lib.ammo.configupdate]]
 
-* [[lib.ammo.drones.xml]]
+* [[lib.ammo.drones]]
 
-* [[lib.ammo.missiles.xml]]
+* [[lib.ammo.missiles]]
 
-* [[lib.find.point.indeepspace.xml]]
+* [[lib.find.point.indeepspace]]
 
-* [[lib.recall.subordinates.xml]]
+* [[lib.recall.subordinates]]
 
-* [[lib.request.orders.xml]]
+* [[lib.request.orders]]
 
-* [[lib.respond.foundabandonedship.xml]]
+* [[lib.respond.foundabandonedship]]
 
-* [[lib.respond.inspected.xml]]
+* [[lib.respond.inspected]]
 
-* [[lib.set.weaponmode.xml]]
+* [[lib.set.weaponmode]]
 
-* [[lib.target.selection.xml]]
+* [[lib.target.selection]]
 
-* [[lib.units.combat.xml]]
+* [[lib.units.combat]]
 
-* [[lib.units.trade.xml]]
-
-</details>
-
-<details>
-<summary>masstraffic.x.xml</summary>
-
-* [[masstraffic.dummy.xml]]
-
-* [[masstraffic.fight.xml]]
-
-* [[masstraffic.flee.xml]]
-
-* [[masstraffic.generic.xml]]
-
-* [[masstraffic.handler.attacked.xml]]
-
-* [[masstraffic.police.xml]]
-
-* [[masstraffic.return.xml]]
-
-* [[masstraffic.watchdog.xml]]
+* [[lib.units.trade]]
 
 </details>
 
 <details>
-<summary>mining.x.xml</summary>
+<summary>masstraffic.x</summary>
 
-* [[mining.collect.drone.xml]]
+* [[masstraffic.dummy]]
 
-* [[mining.collect.ship.capital.xml]]
+* [[masstraffic.fight]]
 
-* [[mining.collect.ship.liquid.xml]]
+* [[masstraffic.flee]]
 
-* [[mining.collect.ship.medium.xml]]
+* [[masstraffic.generic]]
+
+* [[masstraffic.handler.attacked]]
+
+* [[masstraffic.police]]
+
+* [[masstraffic.return]]
+
+* [[masstraffic.watchdog]]
+
 </details>
 
 <details>
-<summary>move.x.xml</summary>
+<summary>mining.x</summary>
 
-* [[move.attack.object.capital.xml]]
+* [[mining.collect.drone]]
 
-* [[move.autopilot.xml]]
+* [[mining.collect.ship.capital]]
 
-* [[move.buildership.xml]]
+* [[mining.collect.ship.liquid]]
 
-* [[move.claim.xml]]
-
-* [[move.collect.drone.xml]]
-
-* [[move.collect.ship.capship.xml]]
-
-* [[move.collect.ship.smallship.xml]]
-
-* [[move.escapepod.xml]]
-
-* [[move.evade.xml]]
-
-* [[move.flee.boost.xml]]
-
-* [[move.flee.dock.xml]]
-
-* [[move.flee.highway.xml]]
-
-* [[move.flee.maneuver.xml]]
-
-* [[move.flee.xml]]
-
-* [[move.gate.xml]]
-
-* [[move.generic.xml]]
-
-* [[move.hack.station.storage.xml]]
-
-* [[move.idle.xml]]
-
-* [[move.nearby.xml]]
-
-* [[move.nohighway.xml]]
-
-* [[move.park.xml]]
-
-* [[move.random.xml]]
-
-* [[move.seekenemies.xml]]
-
-* [[move.undock.xml]]
-
-* [[move.unpark.xml]]
-
-* [[move.wareexchange.xml]]
+* [[mining.collect.ship.medium]]
 </details>
 
 <details>
-<summary>order.x.xml</summary>
+<summary>move.x</summary>
 
-* [[order.assign.commander.xml]]
+* [[move.attack.object.capital]]
 
-* [[order.build.deploy.xml]]
+* [[move.autopilot]]
 
-* [[order.build.equip.xml]]
+* [[move.buildership]]
 
-* [[order.build.find.task.xml]]
+* [[move.claim]]
 
-* [[order.collect.ship.radius.xml]]
+* [[move.collect.drone]]
 
-* [[order.collect.ship.xml]]
+* [[move.collect.ship.capship]]
 
-* [[order.deployobjectatposition.xml]]
+* [[move.collect.ship.smallship]]
 
-* [[order.dock.trade.player.xml]]
+* [[move.escapepod]]
 
-* [[order.dock.wait.xml]]
+* [[move.evade]]
 
-* [[order.dock.xml]]
+* [[move.flee.boost]]
 
-* [[order.fight.attack.object.xml]]
+* [[move.flee.dock]]
 
-* [[order.fight.board.xml]]
+* [[move.flee.highway]]
 
-* [[order.fight.escort.xml]]
+* [[move.flee.maneuver]]
 
-* [[order.fight.lasertower.xml]]
+* [[move.flee]]
 
-* [[order.fight.patrol.xml]]
+* [[move.gate]]
 
-* [[order.fight.protect.position.xml]]
+* [[move.generic]]
 
-* [[order.fight.protect.ship.xml]]
+* [[move.hack.station.storage]]
 
-* [[order.fight.protect.station.xml]]
+* [[move.idle]]
 
-* [[order.mining.collect.ship.xml]]
+* [[move.nearby]]
 
-* [[order.mining.player.xml]]
+* [[move.nohighway]]
 
-* [[order.mining.routine.xml]]
+* [[move.park]]
 
-* [[order.move.die.xml]]
+* [[move.random]]
 
-* [[order.move.follow.xml]]
+* [[move.seekenemies]]
 
-* [[order.move.recon.explore.xml]]
+* [[move.undock]]
 
-* [[order.move.recon.update.xml]]
+* [[move.unpark]]
 
-* [[order.move.recon.xml]]
-
-* [[order.move.recycle.xml]]
-
-* [[order.move.taxi.xml]]
-
-* [[order.move.wait.object.xml]]
-
-* [[order.move.wait.xml]]
-
-* [[order.player.attack.xml]]
-
-* [[order.plunder.xml]]
-
-* [[order.recall.subordinates.xml]]
-
-* [[order.repair.xml]]
-
-* [[order.restock.subordinates.xml]]
-
-* [[order.restock.xml]]
-
-* [[order.trade.middleman.xml]]
-
-* [[order.trade.perform.xml]]
-
-* [[order.trade.routine.xml]]
-
-* [[order.trade.single.buy.xml]]
-
-* [[order.trade.single.sell.xml]]
-
-* [[order.trade.single.xml]]
-
-* [[order.trade.wareexchange.nonship.xml]]
-
-* [[order.trade.wareexchange.ship.passive.xml]]
-
-* [[order.trade.wareexchange.ship.xml]]
-
-* [[order.wait.signal.xml]]
-
-* [[order.wait.xml]]
-
-* [[orders.base.tradecomputer.xml]]
-
-* [[orders.base.xml]]
+* [[move.wareexchange]]
 </details>
 
 <details>
-<summary>player.interaction.x.xml</summary>
+<summary>order.x</summary>
 
-* [[player.interaction.budget.xml]]
+* [[order.assign.commander]]
 
-* [[player.interaction.tradefailed.xml]]
+* [[order.build.deploy]]
 
-* [[player.interaction.traderesult.xml]]
+* [[order.build.equip]]
 
-* [[player.interaction.xml]]
+* [[order.build.find.task]]
+
+* [[order.collect.ship.radius]]
+
+* [[order.collect.ship]]
+
+* [[order.deployobjectatposition]]
+
+* [[order.dock.trade.player]]
+
+* [[order.dock.wait]]
+
+* [[order.dock]]
+
+* [[order.fight.attack.object]]
+
+* [[order.fight.board]]
+
+* [[order.fight.escort]]
+
+* [[order.fight.lasertower]]
+
+* [[order.fight.patrol]]
+
+* [[order.fight.protect.position]]
+
+* [[order.fight.protect.ship]]
+
+* [[order.fight.protect.station]]
+
+* [[order.mining.collect.ship]]
+
+* [[order.mining.player]]
+
+* [[order.mining.routine]]
+
+* [[order.move.die]]
+
+* [[order.move.follow]]
+
+* [[order.move.recon.explore]]
+
+* [[order.move.recon.update]]
+
+* [[order.move.recon]]
+
+* [[order.move.recycle]]
+
+* [[order.move.taxi]]
+
+* [[order.move.wait.object]]
+
+* [[order.move.wait]]
+
+* [[order.player.attack]]
+
+* [[order.plunder]]
+
+* [[order.recall.subordinates]]
+
+* [[order.repair]]
+
+* [[order.restock.subordinates]]
+
+* [[order.restock]]
+
+* [[order.trade.middleman]]
+
+* [[order.trade.perform]]
+
+* [[order.trade.routine]]
+
+* [[order.trade.single.buy]]
+
+* [[order.trade.single.sell]]
+
+* [[order.trade.single]]
+
+* [[order.trade.wareexchange.nonship]]
+
+* [[order.trade.wareexchange.ship.passive]]
+
+* [[order.trade.wareexchange.ship]]
+
+* [[order.wait.signal]]
+
+* [[order.wait]]
+
+* [[orders.base.tradecomputer]]
+
+* [[orders.base]]
 </details>
 
 <details>
-<summary>trade.x.xml</summary>
+<summary>player.interaction.x</summary>
 
-* [[player.interaction.xml]]
+* [[player.interaction.budget]]
 
-* [[trade.find.commander.xml]]
+* [[player.interaction.tradefailed]]
 
-* [[trade.find.free.xml]]
+* [[player.interaction.traderesult]]
 
-* [[trade.station.xml]]
+* [[player.interaction]]
+</details>
+
+<details>
+<summary>trade.x</summary>
+
+* [[player.interaction]]
+
+* [[trade.find.commander]]
+
+* [[trade.find.free]]
+
+* [[trade.station]]
 </details>
