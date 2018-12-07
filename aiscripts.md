@@ -25,32 +25,77 @@
 
 <details>
 <summary>fight.x.xml</summary>
+
 * fight.attack.object.bigtarget.xml
+
 * fight.attack.object.capital.xml
+
 * fight.attack.object.fighter.xml
+
 * fight.attack.object.medium.xml
+
 * fight.attack.object.station.xml
+
 </details>
 
 <details>
 <summary>interrupt.x.xml</summary>
+
 * interrupt.attacked.xml
+
 * interrupt.changedsector.xml
+
 * interrupt.disengage.xml
+
+
 * interrupt.foundabandonedship.xml
+
 * interrupt.inspected.xml
+
 * interrupt.job.remove.xml
+
 * interrupt.missilelock.xml
+
 * interrupt.npc.usecases.xml
+
 * interrupt.restock.xml
+
 * interrupt.scanned.xml
+
 * interrupt.stoporder.xml
+
 * interrupt.targetinvalid.xml
+
 </details>
 
 
 <details>
-<summary></summary>
+<summary>lib.x.xml</summary>
+
+* lib.ammo.configupdate.xml
+
+* lib.ammo.drones.xml
+
+* lib.ammo.missiles.xml
+
+* lib.find.point.indeepspace.xml
+
+* lib.recall.subordinates.xml
+
+* lib.request.orders.xml
+
+* lib.respond.foundabandonedship.xml
+
+* lib.respond.inspected.xml
+
+* lib.set.weaponmode.xml
+
+* lib.target.selection.xml
+
+* lib.units.combat.xml
+
+* lib.units.trade.xml
+
 </details>
 
 <details>
