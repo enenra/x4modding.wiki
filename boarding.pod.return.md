@@ -10,9 +10,9 @@ initialwaittime |
 debugoutputchance | 0
 
 # Interrupts
-handler | comment
---- | ---
-TargetInvalidHandler
+handler | aiscript | comment
+--- | --- | ---
+TargetInvalidHandler | [[interrupt.targetinvalid]]
 
 # Description
 
