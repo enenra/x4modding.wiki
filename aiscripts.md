@@ -310,8 +310,6 @@
 <details>
 <summary>trade.x</summary>
 
-* [[player.interaction]]
-
 * [[trade.find.commander]]
 
 * [[trade.find.free]]
