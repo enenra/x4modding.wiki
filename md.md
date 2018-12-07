@@ -43,11 +43,6 @@
 
 <details>
 <summary>[[GenericMissions]]</summary>
-</details>
-
-
-<details>
-<summary>[[GenericMissions]]</summary>
 
 * [[GM_AchieveCoverage]]
 * [[GM_Assassinate]]
@@ -82,6 +77,31 @@
 * [[GM_TrackShip]]
 * [[GM_Transport_Passengers]]
 * [[GM_UnlockShadyGuy]]
+</details>
+
+<details>
+<summary>[[Guidance]]</summary>
+</details>
+
+<details>
+<summary>[[InitUniverse]]</summary>
+</details>
+
+<details>
+<summary>[[Job_Helper]]</summary>
+</details>
+
+<details>
+<summary>[[LIB_*]]</summary>
+
+* [[LIB_Create_Enemies]]
+* [[LIB_Create_Ships]]
+* [[LIB_Factions]]
+* [[LIB_Generic]]
+* [[LIB_HolomapBriefing]]
+* [[LIB_HolomapTarget]]
+* [[LIB_Processed_Trades]]
+* [[LIB_Reward_Balancing]]
 </details>
 
 # Notes
