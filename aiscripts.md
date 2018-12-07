@@ -99,11 +99,36 @@
 </details>
 
 <details>
-<summary></summary>
+<summary>masstraffic.x.xml</summary>
+
+* masstraffic.dummy.xml
+
+* masstraffic.fight.xml
+
+* masstraffic.flee.xml
+
+* masstraffic.generic.xml
+
+* masstraffic.handler.attacked.xml
+
+* masstraffic.police.xml
+
+* masstraffic.return.xml
+
+* masstraffic.watchdog.xml
+
 </details>
 
 <details>
-<summary></summary>
+<summary>mining.x.xml</summary>
+
+* mining.collect.drone.xml
+
+* mining.collect.ship.capital.xml
+
+* mining.collect.ship.liquid.xml
+
+* mining.collect.ship.medium.xml
 </details>
 
 <details>
