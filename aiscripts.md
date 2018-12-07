@@ -4,7 +4,7 @@
 </details>
 
 <details>
-<summary>boarding.x</summary>
+<summary>boarding.*</summary>
 
 * [[boarding.pod.return]]
 
@@ -13,7 +13,7 @@
 </details>
 
 <details>
-<summary>build.x</summary>
+<summary>build.*</summary>
 
 * [[build.buildstorage]]
 
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary>fight.x</summary>
+<summary>fight.*</summary>
 
 * [[fight.attack.object.bigtarget]]
 
@@ -45,7 +45,7 @@
 </details>
 
 <details>
-<summary>interrupt.x</summary>
+<summary>interrupt.*</summary>
 
 * [[interrupt.attacked]]
 
@@ -76,7 +76,7 @@
 
 
 <details>
-<summary>lib.x</summary>
+<summary>lib.*</summary>
 
 * [[lib.ammo.configupdate]]
 
@@ -105,7 +105,7 @@
 </details>
 
 <details>
-<summary>masstraffic.x</summary>
+<summary>masstraffic.*</summary>
 
 * [[masstraffic.dummy]]
 
@@ -126,7 +126,7 @@
 </details>
 
 <details>
-<summary>mining.x</summary>
+<summary>mining.*</summary>
 
 * [[mining.collect.drone]]
 
@@ -138,7 +138,7 @@
 </details>
 
 <details>
-<summary>move.x</summary>
+<summary>move.*</summary>
 
 * [[move.attack.object.capital]]
 
@@ -194,7 +194,7 @@
 </details>
 
 <details>
-<summary>order.x</summary>
+<summary>order.*</summary>
 
 * [[order.assign.commander]]
 
@@ -296,7 +296,7 @@
 </details>
 
 <details>
-<summary>player.interaction.x</summary>
+<summary>player.interaction.*</summary>
 
 * [[player.interaction.budget]]
 
@@ -308,7 +308,7 @@
 </details>
 
 <details>
-<summary>trade.x</summary>
+<summary>trade.*</summary>
 
 * [[trade.find.commander]]
 
