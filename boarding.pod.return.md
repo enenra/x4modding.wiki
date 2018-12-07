@@ -1,16 +1,16 @@
 # Overview
 
 ***
-# Params
+# Parameters
 
-name | default | comment
+param | default | comment
 --- | --- | ---
 target | 
 initialwaittime |
 debugoutputchance | 0
 
 # Interrupts
-ref | comment
+handler | comment
 --- | ---
 TargetInvalidHandler
 
