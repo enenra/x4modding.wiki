@@ -42,3 +42,4 @@
 * [Enabling Debugtext](https://forum.egosoft.com/viewtopic.php?f=181&t=404557)
 * [Getting Started: Tools, Scripting and Modding](https://forum.egosoft.com/viewtopic.php?f=181&t=402452)
 * (XR) [XML Patch Guide](https://forum.egosoft.com/viewtopic.php?t=354310)
+* [csv of the extracted cat filetree](x4modding/x4xtracted-1.2.1.csv)
