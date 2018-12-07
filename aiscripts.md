@@ -1,5 +1,7 @@
 # Contents
-* aiscripts.xsd
+<details>
+<summary>aiscripts.xsd</summary>
+</details>
 
 <details>
 <summary>boarding.x.xml</summary>
@@ -19,9 +21,13 @@
 
 </details>
 
-* drone.pickup.xml
+<details>
+<summary>drone.pickup.xml</summary>
+</details>
 
-* engineer.ai.xml
+<details>
+<summary>engineer.ai.xml</summary>
+</details>
 
 <details>
 <summary>fight.x.xml</summary>
