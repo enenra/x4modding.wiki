@@ -1,12 +1,9 @@
 # Overview
 TODO: write an overview xD
 # Contents
-<details>
-<summary>fx</summary>
-<details>
-<summary>weaponFx</summary>
-<details>
-<summary>macros</summary>
+<details><summary>fx</summary>
+<ul><details><summary>weaponFx</summary>
+<ul><details><summary>macros</summary>
 
 * [[bullet macros]]
 
