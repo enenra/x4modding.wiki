@@ -1,1 +1,35 @@
-This is the landing page for the libraries folder.
+# Overview
+
+***
+# Files
+* [[adsigns]]
+* [[aicompat]]
+* [[Animation_Sequences]]
+* [[assignments]]
+* [[baskets]]
+* [[behaviours]]
+* [[character_components]]
+* [[character_macros]]
+* [[charactergroups]]
+* [[characters]]
+* [[clothingmods]]
+* [[component]]
+* [[config]]
+* [[config_gfxpreset_high]]
+* [[config_gfxpreset_low]]
+* [[config_gfxpreset_ultra]]
+* [[config_linux]]
+* [[constructionplans]]
+* [[contexts]]
+* [[controlschemes_default]]
+* [[controlschemes_experimental]]
+* [[controlschemes_for_movie_capturing]]
+* [[defaults]]
+* [[drops]]
+* [[editor]]
+* [[effects]]
+* [[emotedb]]
+* [[entitytypes]]
+* [[equipmentmods]]
+* [[eventdefs]]
+# Notes
