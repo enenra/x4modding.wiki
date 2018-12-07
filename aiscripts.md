@@ -1,9 +1,47 @@
 #Contents
+* aiscripts.xsd
+
 <details>
 <summary>boarding.x.xml</summary>
-*boarding.pod.return.xml
-*boarding.pod.xml
+* boarding.pod.return.xml
+* boarding.pod.xml
 </details>
+
+<details>
+<summary>build.x.xml</summary>
+build.buildstorage.xml
+build.shiptrader.xml
+</details>
+
+* drone.pickup.xml
+
+* engineer.ai.xml
+
+<details>
+<summary>fight.x.xml</summary>
+* fight.attack.object.bigtarget.xml
+* fight.attack.object.capital.xml
+* fight.attack.object.fighter.xml
+* fight.attack.object.medium.xml
+* fight.attack.object.station.xml
+</details>
+
+<details>
+<summary>interrupt.x.xml</summary>
+* interrupt.attacked.xml
+* interrupt.changedsector.xml
+* interrupt.disengage.xml
+* interrupt.foundabandonedship.xml
+* interrupt.inspected.xml
+* interrupt.job.remove.xml
+* interrupt.missilelock.xml
+* interrupt.npc.usecases.xml
+* interrupt.restock.xml
+* interrupt.scanned.xml
+* interrupt.stoporder.xml
+* interrupt.targetinvalid.xml
+</details>
+
 
 <details>
 <summary></summary>
@@ -17,3 +55,10 @@
 <summary></summary>
 </details>
 
+<details>
+<summary></summary>
+</details>
+
+<details>
+<summary></summary>
+</details>
