@@ -33,3 +33,9 @@
 * [[GUI / HUD]]
 * [[Ships & Models in General]]
 * [[Balance]]
+
+## Unsorted:
+* [Topic regarding replacing default font](https://forum.egosoft.com/viewtopic.php?f=181&t=403567)
+* [Exporting / Importing in Blender](https://forum.egosoft.com/viewtopic.php?f=181&t=404786)
+* (XR) [Working with custom 3D models](https://forum.egosoft.com/viewtopic.php?t=376472)
+* (XR) [.xmf/.xac <-> .dae converter](https://forum.egosoft.com/viewtopic.php?t=360045)
