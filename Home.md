@@ -43,3 +43,4 @@
 * [Getting Started: Tools, Scripting and Modding](https://forum.egosoft.com/viewtopic.php?f=181&t=402452)
 * (XR) [XML Patch Guide](https://forum.egosoft.com/viewtopic.php?t=354310)
 * [csv of the extracted cat filetree](https://github.com/enenra/x4modding/blob/master/x4xtracted-1.21.csv)
+* [How to make your own sector (PDF)](https://cdn.discordapp.com/attachments/502057640877228042/520966206530912262/x4mapmod.pdf)
