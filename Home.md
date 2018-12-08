@@ -47,4 +47,4 @@
 
 # Templates & Resources
 
-* [[t-file page allocations]]
+* [t-file page allocations](https://docs.google.com/spreadsheets/d/1pbYHdi3uCDKuHo4UrI06XCdvi-GDIFkJCdESdgKrcI8/edit#gid=0)
