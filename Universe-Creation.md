@@ -273,6 +273,62 @@ Those are unlike XR defined separately from map: in libraries/mapdefaults.xml. Y
   </dataset>  
 </defaults>
 ```
+## Advanced - Gates
+
+Gates have to be in the zone.
+We should create a zone in each sector we would like to connect with gates.
+
+```xml
+<macro name="esc_zone001_cluster_05_sector_001_macro" class="zone">
+  <component ref="standardzone"/>
+  <connections>
+    <connection name="esc_gate_c05_c06_positive_connection" ref="gates">
+      <offset>
+        <position x="0" y="500" z="0" />
+      </offset>
+      <macro ref="props_gates_orb_accelerator_01_macro" connection="space" />
+     </connection>
+  </connections>
+</macro>
+```
+
+As you can see I create the first zone for cluster 5 and its only sector. Then I add connection in the sector to this zone.
+Zone connections have a gate: terran orbital accelerator(props_gates_orb_accelerator_01_macro) in this case.
+There are two known types of gates:
+* props_gates_orb_accelerator_01_macro
+* props_gates_anc_gate_macro
+
+Position is in relation to the zone center. As you can see it is 500 meter higher than ecliptic plane: this is how vanilla does it, probably, to keep highways nice and low without interfering with large traffic getting through.
+I use different naming scheme from vanilla and call gates _positive_ or _negative_ depending on which size of their destination they are.
+
+Another zone in destination is almost the same:
+
+```xml
+<macro name="esc_zone001_cluster_06_sector_001_macro" class="zone">
+  <component ref="standardzone"/>
+  <connections>
+    <connection name="esc_gate_c05_c06_negative_connection" ref="gates">
+      <offset>
+        <position x="0" y="500" z="0" />
+      </offset>
+      <macro ref="props_gates_orb_accelerator_01_macro" connection="space" />
+     </connection>
+  </connections>
+</macro>
+```
+
+It should be connected to only sector of cluster 6, obviously.
+If you run the game at this point you will notice that there are two gates which claim to be inactive because there is no active connection yet. props_gates_orb_accelerator_01_macro will look operational, but props_gates_anc_gate_macro has a special look when it is inactive. Using props_gates_anc_gate_macro is safe if you want to have some unconnected gates for immersion on later growth of your mod(or even addons!).
+
+Actual connections are defined in galaxy.xml. Let's take a look:
+
+```xml
+<connection name="esc_gate_c05_c06" ref="destination" path="../esc_cluster_05_connection/esc_cluster_05_sector001_connection/esc_zone001_cluster_05_sector_001_connection/esc_gate_c05_c06_positive_connection">
+  <macro connection="destination" path="../../../../../esc_cluster_06_connection/esc_cluster_06_sector_001_connection/esc_zone001_cluster_06_sector_001_connection/esc_gate_c05_c06_negative_connection" />
+</connection>
+```
+
+That is why we needed adequate connection naming: we define paths through all the connections starting from galaxy itself towards the gate connection in the zone. Gates will not be operational if there is at least one problem in each of paths!
 
 ## Appendix 1: Paths
 
