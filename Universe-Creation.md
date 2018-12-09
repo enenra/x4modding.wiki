@@ -2,7 +2,7 @@
 
 How to create a universe from scratch and bake an apple pie for X4 Foundations
 ## Concepts
-Before doing anything usefull I would like to provide some fundamental information without which any attempts at planning will fail miserably and due to specifics of the process it is crucial to do some preparations before delving into stuff as the game tends to take 'fail silently' approach.
+Before doing anything useful I would like to provide some fundamental information without which any attempts at planning will fail miserably and due to specifics of the process it is crucial to do some preparations before delving into stuff as the game tends to take 'fail silently' approach.
 
 * Base unit of the game is METER which means 1000 is one ingame kilometer.
 * Game accepts scientific floating point notation
@@ -77,7 +77,7 @@ We define cluster the same way as the galaxy except it should have a different n
 </macro>
 ```
 
-But there is a slight difference! It has a connection of some relation to "content". This tells the game this cluster should be associated with the backdrop graphics of Cluster_01. assets/environments/cluster contains all the graphics Egosoft created for the game and you could choose from any of those.
+But there is a slight difference! It has a connection of some relation to "content". This tells the game this cluster should be associated with the backdrop graphics of Cluster_01. assets/environments/cluster contains all the graphics **Egosoft** created for the game and you could choose from any of those.
 Let's make the game know where it resides to adding an entry to macros.xml:
 
 ```xml
@@ -171,7 +171,7 @@ This zone is now fully operational.
 ## Gamestart
 
 To appear in our new universe we need to create a gamestart(or change existing, but it is not in the scope of this tutorial). To create a new gamestart you have to create a gamestart definitions xml file "libraries/gamestarts.xml".
-I recommed this one:
+I recommend this one:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <gamestarts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="gamestarts.xsd">
@@ -236,7 +236,7 @@ I recommed this one:
 </gamestarts>
 ```
 
-It is a default paranid start in the new galaxy. The part which is of interest for us is 
+It is a default Paranid start in the new galaxy. The part which is of interest for us is 
 
 ```xml
 <location galaxy="esc_universe_macro" zone="esc_zone001_cluster_01_sector001_macro">
@@ -299,7 +299,7 @@ There are two known types of gates:
 * props_gates_anc_gate_macro
 
 Position is in relation to the zone center. As you can see it is 500 meter higher than ecliptic plane: this is how vanilla does it, probably, to keep highways nice and low without interfering with large traffic getting through.
-I use different naming scheme from vanilla and call gates _positive_ or _negative_ depending on which size of their destination they are.
+I use different naming scheme from vanilla and call gates _positive_ or _negative_ depending on which side of their destination they are.
 
 Another zone in destination is almost the same:
 
@@ -318,7 +318,7 @@ Another zone in destination is almost the same:
 ```
 
 It should be connected to only sector of cluster 6, obviously.
-If you run the game at this point you will notice that there are two gates which claim to be inactive because there is no active connection yet. props_gates_orb_accelerator_01_macro will look operational, but props_gates_anc_gate_macro has a special look when it is inactive. Using props_gates_anc_gate_macro is safe if you want to have some unconnected gates for immersion on later growth of your mod(or even addons!).
+If you run the game at this point you will notice that there are two gates which claim to be inactive because there is no active connection yet. props_gates_orb_accelerator_01_macro will look operational, but props_gates_anc_gate_macro has a special look when it is inactive. Using props_gates_anc_gate_macro is safe if you want to have some unconnected gates for immersion or later growth of your mod(or even addons!).
 
 Actual connections are defined in galaxy.xml. Let's take a look:
 
