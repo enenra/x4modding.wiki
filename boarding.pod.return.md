@@ -14,8 +14,23 @@ handler | aiscript | comment
 --- | --- | ---
 `TargetInvalidHandler` | [[interrupt.targetinvalid]]
 
+# Returns
+param | param2 | comment
+--- | --- | ---
+`null` | 
+`boarding.pod` | `returned`
+
 # Description
+This script essentially handles the removal of boarding pods. It either has them dock at a specified `target` or, if the attention level is low enough, just deletes the pod outright.
 
 # Usage
+```xml
+<run_script name="'boarding.pod.return'" result="$locresponse">
+ <param name="target" value="$target"/>
+ <param name="initialwaittime" value="10s"/>
+ <param name="debugoutputchance" value="100"/>
+</run_script>
+```
+
 
 # Notes
