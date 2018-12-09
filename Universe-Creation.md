@@ -99,7 +99,10 @@ Indeed, we have created the cluster, but it is in total vacuum - we need to make
 Name of connection could be anything, but I recommend naming them the same as macros except replacing _macro with _connection. In case we would need to reference it later it will make more sense to have it that way. Why we would want to reference them you might ask? For gates and highways of course!
 
 Position is where it will be situated on the map. In case hexagon is misaligned you will get nasty z-fighting on your map.
-TODO: Deltagrams image
+
+![Deltagraph](https://github.com/enenra/x4modding/blob/master/wiki/images/tutorials/ita_universe/cluster_deltamap.png)
+
+This deltagraph is indicating relative coordinates to align your hexes. Take your cluster x and z positions. Lets call them ox and oz (original x and original z). Choose the hex around central one from the deltagraph and take its x and z while multiplying by 1000. Add result to corresponding ox and oz. Total for each coordinate is a new aligned position for your new cluster.
 
 ## Sector
 
