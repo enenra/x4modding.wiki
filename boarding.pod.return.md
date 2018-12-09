@@ -20,6 +20,15 @@ param | param2 | comment
 `null` | 
 `boarding.pod` | `returned`
 
+# Signals
+## Sending
+object | param | param2 | comment
+--- | --- | --- | ---
+`this.ship` | `boarding.pod` | `returned`
+
+## Receiving
+None.
+
 # Description
 This script essentially handles the removal of boarding pods. It either has them dock at a specified `target` or, if the attention level is low enough, just deletes the pod outright.
 
