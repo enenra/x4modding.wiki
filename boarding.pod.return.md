@@ -17,13 +17,13 @@ handler | aiscript | comment
 # Returns
 return | comment
 --- | ---
-`null` | 
+`null` | If `target` does not exist or `target` does not belong to the player.
 
 # Signals
 ## Sending
 object | param | param2 | comment
 --- | --- | --- | ---
-`this.ship` | `boarding.pod` | `returned`
+`this.ship` | `boarding.pod` | `returned` | The script has completed successfully.
 
 ## Receiving
 None.
