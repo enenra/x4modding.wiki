@@ -15,10 +15,9 @@ handler | aiscript | comment
 `TargetInvalidHandler` | [[interrupt.targetinvalid]]
 
 # Returns
-param | param2 | comment
---- | --- | ---
+return | comment
+--- | ---
 `null` | 
-`boarding.pod` | `returned`
 
 # Signals
 ## Sending
