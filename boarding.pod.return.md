@@ -7,12 +7,12 @@ param | default | comment
 --- | --- | ---
 `target` | | The `target` the boarding pod should dock at.
 `initialwaittime` | | The delay before the `target` is moved.
-`debugoutputchance` | 0 | Whether to display debug text.
+`debugoutputchance` | 0 | Whether to display debug text. 100 = debug text activated.
 
 # Interrupts
 handler | aiscript | comment
 --- | --- | ---
-`TargetInvalidHandler` | [[interrupt.targetinvalid]]
+`TargetInvalidHandler` | [[interrupt.targetinvalid]] | 
 
 # Returns
 return | comment
@@ -39,6 +39,5 @@ This script essentially handles the removal of boarding pods. It either has them
  <param name="debugoutputchance" value="100"/>
 </run_script>
 ```
-
 
 # Notes
