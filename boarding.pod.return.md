@@ -41,3 +41,4 @@ This script essentially handles the removal of boarding pods. It either has them
 ```
 
 # Notes
+* This script does not seem to get called by anything currently.
