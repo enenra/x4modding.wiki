@@ -1,5 +1,5 @@
 # Overview
-The assets folder contains files for the various physical assets in X4. This includes models (ships, station parts, props, ect), textures, effects, sounds, and many more. The assets folder also contains macros for all of these as well.
+The assets folder contains files for the various physical assets in X4. This includes the models for ships, station parts, props, asteroids, ect). The assets folder also contains macros for all of these as well.
 
 TODO: add more to overview
 # Files
