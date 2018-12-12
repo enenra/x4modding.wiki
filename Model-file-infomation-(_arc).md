@@ -1,3 +1,5 @@
+File information _arc had linked to in his topic. Putting it here for now so it doesn't get lost.
+
 XMF file info
 
 ```
