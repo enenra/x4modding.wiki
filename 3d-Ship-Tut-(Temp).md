@@ -24,7 +24,7 @@ To be able to use this tutorial you need the following tools:
 Overview of files that make up a ship
 Each ship consists of a number of files. These include an XML file that describes the “makeup of the ship”, a macro file that acts like the tship entry from the older games. (MORE DETAIL AS I PLAY AROUND WITH IT). And a folder containing a collection of .XMF files that contain the actual mesh information.  
 Example XML file
-```
+```xml
 <components>
 <component name="units_kill_box">
 	<source geometry="extensions\SBMod_Test\assets\units\size_l\units_kill_box_data" />
@@ -81,7 +81,7 @@ Example XML file
 
 Name of the component is described in this line. 
 
-```
+```xml
 <component name="units_kill_box">
 
 Connections used in this model are described here . (MORE INFO ABOUT WHAT CAN BE HERE)
@@ -100,7 +100,7 @@ Each connection has a name. This is used later (MORE INFO HERE)
 
 Parts for a connection are described here. 
 
-```
+```xml
 <parts>
 	<part name="part_detail">
 		<size>
@@ -120,7 +120,7 @@ Parts for a connection are described here.
 Each part has a part name, size infomation and can have (CHECK) a number of LODS. The index of each LOD increments as you add more.  The material section can have a number of materials. Each one having an unique ID and REF. The REF is the important part in terms of getting the texture to work. This is not a link to a texture file but a link to the material  in the material library. More info on that in section SOMETHING.
 
 Example Marco file
-```
+```xml
 <macros>
 	<macro name="units_kill_box_macro" class="ship_s">
 		<component ref="units_kill_box" />
@@ -161,7 +161,7 @@ The component that this macro links to. Same name as used in the models XML file
 
 Properties for a ship are described in the following section. 
 
-```
+```xml
 <properties>
 	<identification name="test" description="test" />
 	<hull max="1600000" />
