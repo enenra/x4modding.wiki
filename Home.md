@@ -24,7 +24,7 @@
 * [[scriptproperties]]
 
 # Tutorials
-
+* [[3d Ship Tut (Temp)]]
 ## Basics
 
 ## Advanced
