@@ -50,5 +50,5 @@
 * [Code complete scripting with Visual studio](https://forum.egosoft.com/viewtopic.php?f=181&t=408087)
 
 # Templates & Resources
-
 * [t-file page allocations](https://docs.google.com/spreadsheets/d/1pbYHdi3uCDKuHo4UrI06XCdvi-GDIFkJCdESdgKrcI8/edit#gid=0)
+* [CAS - Community Alternate Start 0.06	](https://forum.egosoft.com/viewtopic.php?f=181&t=405102)
