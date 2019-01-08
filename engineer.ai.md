@@ -19,7 +19,7 @@ A cycle happens at a rate of once every 10-11s.
 `droneModifier` = `baseModifier` + 1 * `num Mk1 Repair Drones` + 2 * `num Mk2 Repair Drones` + ... + X * `num MkX Repair Drones`  
 `crewCombinedSkill` = not sure how the game calculates this, but it is a value between 0-100  
 
-Repair Amount = `baseRate` * max(`droneModifier`,`baseModifier`) * min(`crewCombinedSkill`, 90) + 10 / 25
+Repair Amount = `baseRate` * max(`droneModifier`,`baseModifier`) * (min(`crewCombinedSkill`, 90) + 10) / 25
 
 # Notes
 * Need some testing done for M ships to confirm if it works on them or not
