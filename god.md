@@ -19,7 +19,7 @@ This xml determines object, station, and product (production module) spawns at t
 
 Element| Attribute| comment
 --- | --- | ---
-/stations/defaults/location | newzonechance | ***need description***
+/stations/defaults/location | newzonechance | Chance (0.0 to 1.0) of the god entry to not attempt to be placed in an existing zone and instead create a new zone. No effect if a zone macro is specified.
 /stations/defaults/location | coreboundaryzoneheight | ***need description***
 
 Per SirNukes (04/2020): " I tried adding 20 extra zones to each sector manually, to see if god would use them, but it is still complaining about not being able to place stations (actual placement count being unchanged)...okay, I figured it out:  when newzonechance triggers, it forces the station to use a new zone or completely fail, and has no fallback to use existing zones,
