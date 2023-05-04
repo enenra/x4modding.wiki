@@ -1,6 +1,6 @@
 # Overview
 
-This xml determines object, station, and product (production module) spawns at the start of the game. 
+This xml determines object, station, and product (production module) spawns at the start of the game. Depending on the modding goal, one may also have to tweak corresponding values in modules.xml and parameters.xml.
 
 ***
 
