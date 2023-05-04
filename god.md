@@ -41,9 +41,14 @@ Element| Attribute| comment
 `/god/stations/station/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
 `/god/stations/station/location` | galaxy>cluster>sector>zone | location to spawn object in
 `/god/stations/station/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
+`/god/stations/station/location` | faction | faction
+`/god/stations/station/location` | relation | ***need description***
+`/god/stations/station/location` | comparison | ***need description***
+`/god/stations/station/location` | matchextension | if true, the god entry only puts stations in the sectors of the mod the god entry belongs to ***review description***
 `/god/stations/station/location/region` | corerange | min/max | ***need description***
 `/god/stations/station/location/region` | allowhazardous | if true, allows placement in a hazardous region
 `/god/stations/station/location/region` | allowgravidar | ***need description***
+
 `/god/stations/station/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
 `/god/stations/station/station` | macro | used in vanilla god.xml, used for some specific Xenon and Khaak spawns
 `/god/stations/station/station/select/level` | exact | ***need description***
