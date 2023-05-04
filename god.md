@@ -27,13 +27,13 @@ dropping newzonechance to 0 has things being placed now...because it couldn't pl
 
 Element| Attribute| comment
 --- | --- | ---
-/stations/defaults/location/corerange | min/max | Default placement range for god objects based on the core of the sector which is based on jumpgates and highways. 0 to 1 is within the core. Values exceeding 1 will place the object beyond the core boundary by that factor
-/stations/defaults/location/region| allowhazardous | allow placement in hazardous regions, default=false
-/stations/defaults/location/region| allowgravidar | Allow or disallow whether spaces containing gravidar affecting regions can be considered for placement if the god entry does not define any gravidar region rules
-/stations/defaults/modules | production | impacts initial station module limit
-/stations/defaults/modules | storage | impacts initial station storage limit
-/stations/defaults/quota | zone | ***impacts initial number of stations placed per zone?*** 
-/stations/defaults/quota | zone | ***impacts initial number of stations placed per sector?*** 
+`/stations/defaults/location/corerange` | min/max | Default placement range for god objects based on the core of the sector which is based on jumpgates and highways. 0 to 1 is within the core. Values exceeding 1 will place the object beyond the core boundary by that factor
+`/stations/defaults/location/region` | allowhazardous | allow placement in hazardous regions, default=false
+`/stations/defaults/location/region` | allowgravidar | Allow or disallow whether spaces containing gravidar affecting regions can be considered for placement if the god entry does not define any gravidar region rules
+`/stations/defaults/modules` | production | impacts initial station module limit
+`/stations/defaults/modules` | storage | impacts initial station storage limit
+`/stations/defaults/quota` | zone | ***impacts initial number of stations placed per zone?*** 
+`/stations/defaults/quota` | zone | ***impacts initial number of stations placed per sector?*** 
 
 # Notes
 
