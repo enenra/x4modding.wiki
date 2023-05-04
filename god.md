@@ -90,7 +90,6 @@ Element| Attribute| comment
       <object macro="wormhole_v1_macro" />
     </object>
 - This entry adds one wormhole to Tharka's Cascade XV. 
-- corerange ***
 - allowhazardous is required in this case as this sector has a sector-wide hazard. 
 
 ***
