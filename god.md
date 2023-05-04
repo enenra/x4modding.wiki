@@ -27,6 +27,7 @@ Examples
 - corerange ***
 - allowhazardous is required in this case as this sector has a sector-wide hazard. 
 
+
     <object id="pathtoprofit_anomaly_01">
       <quotas>
         <quota galaxy="1" />
