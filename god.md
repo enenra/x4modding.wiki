@@ -63,7 +63,7 @@ Element| Attribute| comment
 `/god/stations/station/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
 `/god/stations/station/location` | galaxy>cluster>sector>zone | location to spawn object in
 `/god/stations/station/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
-`/god/stations/station/location` | faction | faction
+`/god/stations/station/location` | faction | faction - _note: not recommended to use this, relation, and comparison unless you have a specific reason to. these values require the faction to have ownership of the sector, which may not be the case at the point the station tries to load in. _
 `/god/stations/station/location` | relation | ***need description***
 `/god/stations/station/location` | comparison | ***need description***
 `/god/stations/station/location` | matchextension | Only use locations for the corresponding extension (default is true - base game locations for base game god entries, locations defined in the same extension for god entries defined in an extension); if true, the god entry only puts stations in the sectors of the mod the god entry belongs to? ***review description***
