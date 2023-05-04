@@ -1,3 +1,5 @@
+# Overview
+
 This xml determines object, station, and product (factory ware module) spawns at the start of the game. 
 
 ***
@@ -13,7 +15,7 @@ This xml determines object, station, and product (factory ware module) spawns at
 
 ***
 
-**Important elements/attributes with example values**
+# Notes
 
 **Object**
 * id="unique_name"
