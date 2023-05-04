@@ -89,7 +89,6 @@ Element| Attribute| comment
 `/god/products/product/location/economy` | min/max | ***a loadout value that helps partially spawn some modules regardless of allotments set in god.xml and modules.xml***
 `/god/products/product/location/economy` | maxbound | Is the location rejected if its economy level exceeds the 'max' value? If false, location is treated as if it has the 'max' value (defaults to true)
 `/god/products/product/location/security` | min/max | **need verification: minimum and maximum values define the acceptable placement range in locations matching an economy value within that range**
-`/god/products/product/location/security` | maxbound | **need verification: Is the location rejected if its security level exceeds the 'max' value? If false, location is treated as if it has the 'max' value (defaults to true)**
 `/god/products/product/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
 `/god/products/product/module/select` | ware | specify ware, e.g. "quantumtubes"
 `/god/products/product/module/select` | race | faction
