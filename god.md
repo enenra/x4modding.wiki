@@ -9,6 +9,8 @@ This xml determines object, station, and product (production module) spawns at t
 
 `/god/object/object[@id='object_id']`
 
+`/god/stations/defaults`
+
 `/god/stations/station[@id='station_id']`
 
 `/god/stations/products[@id='product_id']`
