@@ -1,9 +1,9 @@
 This xml determines object, station, and product (factory ware module) spawns at the start of the game. 
 
-Important terms
-Location (from largest to smallest): galaxy/cluster/sector/zone
+***
 
-Base XML structure
+
+**Base XML structure**
 
 /god/object/object[@id='object_id']
 
@@ -11,7 +11,72 @@ Base XML structure
 
 /god/stations/products[@id='product_id']
 
-Examples
+***
+
+**Important elements/attributes with example values**
+
+**Object**
+* id="unique_name"
+
+**Station**
+* id="unique_name"
+* owner="faction or player"
+* race="faction"
+* Situational
+  * type="headquarters, factory (used for factories _and_ defence stations), piratebase, tradingstation, shipyard (used for shipyards or wharfs)"
+
+**Product**
+* id="unique_name"
+* owner="faction or player"
+* race="faction"
+* type="factory"
+
+***
+
+**/location/**
+* class="galaxy>cluster>sector>zone" _(listed from general to specific)_
+* macro="e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#"
+* corerange - ***
+* allowhazardous - "" if true, allows placement in a hazardous region 
+* economy (used under /product/location)
+  * min/max="0.1-1" ***
+  * maxbound = "" ***
+* security (used under /product/location)
+  * min/max="0.1-1" ***
+  * maxbound = "" ***
+
+**/position/**
+* used if one wants to specify specific coordinates
+* x="", y="", z=""
+
+**/quotas/quota**
+* galaxy="total # to spawn"
+* sector/zone="out of the total to spawn, how many to spawn per sector/zone"
+
+**/object/object**
+* macro="wormhole_v1_macro"
+
+**/station/station** 
+
+Attribute
+* macro="xenon_small_station_01_macro" - in main god.xml, used for some specific Xenon and Khaak spawns
+
+Child Elements
+* select
+  * faction="faction"
+  * tags="e.g. [piratebase], [tradestation], [defence], [equipmentdock], [wharf]"
+* loadout
+  * level - ***
+    * exact ="0-1"
+  * variation - ***
+    * exact = "#"
+
+**/product/module**
+* select
+  * ware="quantumtubes" race="faction"
+
+**Examples**
+***
 
     <object id="tharkascascade_anomaly_01">
       <quotas>
@@ -26,6 +91,8 @@ Examples
 - This entry adds one wormhole to Tharka's Cascade XV. 
 - corerange ***
 - allowhazardous is required in this case as this sector has a sector-wide hazard. 
+
+***
 
 
     <object id="pathtoprofit_anomaly_01">
