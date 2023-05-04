@@ -87,7 +87,7 @@ Element| Attribute| comment
 `/god/products/product/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
 `/god/products/product/location/region` | ware | ***need description***
 `/god/products/product/location/region` | max | ***need description***
-`/god/products/product/location/economy` | min/max | ***need description***
+`/god/products/product/location/economy` | min/max | ***a loadout value that helps partially spawn some modules regardless of allotments set in god.xml and modules.xml***
 `/god/products/product/location/economy` | maxbound | ***need description***
 `/god/products/product/location/security` | min/max | ***need description***
 `/god/products/product/location/security` | maxbound | ***need description***
