@@ -7,11 +7,11 @@ This xml determines object, station, and product (factory ware module) spawns at
 
 **Base XML structure**
 
-/god/object/object[@id='object_id']
+`/god/object/object[@id='object_id']`
 
-/god/stations/station[@id='station_id']
+`/god/stations/station[@id='station_id']`
 
-/god/stations/products[@id='product_id']
+`/god/stations/products[@id='product_id']`
 
 ***
 
