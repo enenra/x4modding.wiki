@@ -14,7 +14,7 @@ This xml determines object, station, and product (production module) spawns at t
 `/god/stations/products[@id='product_id']`
 
 ***
-# Parameters
+# Defaults
 /stations/defaults - sets default station placement parameters
 
 Element| Attribute| comment
@@ -32,8 +32,8 @@ Element| Attribute| comment
 /stations/defaults/location/region| allowgravidar | ***allow radar use?***
 /stations/defaults/modules | production | ***impacts initial station module #?*** 
 /stations/defaults/modules | storage | ***impacts initial station storage #?*** 
-
-
+/stations/defaults/quota | zone | ***impacts initial number of stations placed per zone?*** 
+/stations/defaults/quota | zone | ***impacts initial number of stations placed per sector?*** 
 
 # Notes
 
