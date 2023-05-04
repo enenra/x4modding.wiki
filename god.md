@@ -67,11 +67,11 @@ Element| Attribute| comment
 `/god/stations/station/location` | matchextension | if true, the god entry only puts stations in the sectors of the mod the god entry belongs to ***review description***
 `/god/stations/station/location/region` | corerange | min/max | ***need description***
 `/god/stations/station/location/region` | allowhazardous | if true, allows placement in a hazardous region
-`/god/stations/station/location/region` | allowgravidar | ***need description***
+`/god/stations/station/location/region` | allowgravidar | Allow whether object can be placed within a gravidar limiting region but not necessarily at an effecting position. Defaults to the value defined in defaults/locations/region
 `/god/stations/station/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
 `/god/stations/station/station` | macro | used in vanilla god.xml, used for some specific Xenon and Khaak spawns
-`/god/stations/station/station/select/level` | exact | ***need description***
-`/god/stations/station/station/select/variation` | exact | ***need description***
+`/god/stations/station/station/select/level` | exact | ***needs verification: The percentage level to which this station should be fitted out with randomly generated equipment. Given as a float between 0 and 1.***
+`/god/stations/station/station/select/variation` | exact | ***needs verification: The variation in level (ignored if level not supplied). Given as a float between 0 and 1 (uses default from parameters if not supplied).***
 
 **Products**
 Element| Attribute| comment
@@ -85,11 +85,11 @@ Element| Attribute| comment
 `/god/products/product/location` | galaxy>cluster>sector>zone | location to spawn object in
 `/god/products/product/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
 `/god/products/product/location/region` | ware | ***need description***
-`/god/products/product/location/region` | max | ***need description***
+`/god/products/product/location/region` | max | The maximum distance the location should be from a region of the specified type.
 `/god/products/product/location/economy` | min/max | ***a loadout value that helps partially spawn some modules regardless of allotments set in god.xml and modules.xml***
-`/god/products/product/location/economy` | maxbound | ***need description***
-`/god/products/product/location/security` | min/max | ***need description***
-`/god/products/product/location/security` | maxbound | ***need description***
+`/god/products/product/location/economy` | maxbound | Is the location rejected if its economy level exceeds the 'max' value? If false, location is treated as if it has the 'max' value (defaults to true)
+`/god/products/product/location/security` | min/max | **need verification: minimum and maximum values define the acceptable placement range in locations matching an economy value within that range**
+`/god/products/product/location/security` | maxbound | **need verification: Is the location rejected if its security level exceeds the 'max' value? If false, location is treated as if it has the 'max' value (defaults to true)**
 `/god/products/product/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
 `/god/products/product/module/select` | ware | specify ware, e.g. "quantumtubes"
 `/god/products/product/module/select` | race | faction
