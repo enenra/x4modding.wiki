@@ -30,7 +30,7 @@ Element| Attribute| comment
 /stations/defaults/location/corerange | max | ***need description***
 /stations/defaults/location/region| allowhazardous | allow placement in hazardous regions, default=false
 /stations/defaults/location/region| allowgravidar | ***allow radar use?***
-/stations/defaults/modules | production | ***impacts initial station module #?*** 
+/stations/defaults/modules | production | ***impacts initial station module #? correlate with settings in parameters.xml and modules.xml?*** 
 /stations/defaults/modules | storage | ***impacts initial station storage #?*** 
 /stations/defaults/quota | zone | ***impacts initial number of stations placed per zone?*** 
 /stations/defaults/quota | zone | ***impacts initial number of stations placed per sector?*** 
