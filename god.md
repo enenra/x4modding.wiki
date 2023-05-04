@@ -68,7 +68,6 @@ Element| Attribute| comment
 `/god/stations/station/location/region` | corerange | min/max | ***need description***
 `/god/stations/station/location/region` | allowhazardous | if true, allows placement in a hazardous region
 `/god/stations/station/location/region` | allowgravidar | ***need description***
-
 `/god/stations/station/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
 `/god/stations/station/station` | macro | used in vanilla god.xml, used for some specific Xenon and Khaak spawns
 `/god/stations/station/station/select/level` | exact | ***need description***
