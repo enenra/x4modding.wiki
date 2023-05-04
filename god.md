@@ -1,6 +1,6 @@
 # Overview
 
-This xml determines object, station, and product (factory ware module) spawns at the start of the game. 
+This xml determines object, station, and product (production module) spawns at the start of the game. 
 
 ***
 
@@ -61,7 +61,7 @@ Element| Attribute| comment
 `/god/products/product` | owner | faction or player
 `/god/products/product` | race | faction
 `/god/products/product` | type | factory
-`/god/products/product/quota/quotas` | galaxy | total # to spawn
+`/god/products/product/quota/quotas` | galaxy | total # of production modules to spawn
 `/god/products/product/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
 `/god/products/product/location` | galaxy>cluster>sector>zone | location to spawn object in
 `/god/products/product/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
