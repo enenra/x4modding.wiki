@@ -17,7 +17,7 @@ This xml determines object, station, and product (factory ware module) spawns at
 
 # Notes
 
-Objects
+**Objects**
 Element| Attribute| comment
 --- | --- | ---
 `/god/objects/object` | id | a unique name
@@ -30,7 +30,7 @@ Element| Attribute| comment
 `/god/products/object/position` | x="" y="" z="" | used if one wants to specify specific coordinates
 `/god/products/object/object` | macro | macro reference for object type, e.g. "wormhole_v1_macro"
 
-Stations
+**Stations**
 Element| Attribute| comment
 --- | --- | ---
 `/god/stations/station` | id | a unique name
@@ -49,7 +49,7 @@ Element| Attribute| comment
 `/god/stations/station/station/select/level` | exact | ***need description***
 `/god/stations/station/station/select/variation` | exact | ***need description***
 
-Products
+**Products**
 Element| Attribute| comment
 --- | --- | ---
 `/god/products/product` | id | a unique name
