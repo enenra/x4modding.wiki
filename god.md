@@ -37,7 +37,7 @@ Element| Attribute| comment
 
 # Notes
 
-**Objects**
+## Objects
 Element| Attribute| comment
 --- | --- | ---
 `/god/objects/object` | id | a unique name
@@ -50,7 +50,7 @@ Element| Attribute| comment
 `/god/products/object/position` | x="" y="" z="" | used if one wants to specify specific coordinates
 `/god/products/object/object` | macro | macro reference for object type, e.g. "wormhole_v1_macro"
 
-**Stations**
+## Stations
 Element| Attribute| comment
 --- | --- | ---
 `/god/stations/station` | id | a unique name
@@ -73,7 +73,7 @@ Element| Attribute| comment
 `/god/stations/station/station/select/level` | exact | ***needs verification: The percentage level to which this station should be fitted out with randomly generated equipment. Given as a float between 0 and 1.***
 `/god/stations/station/station/select/variation` | exact | ***needs verification: The variation in level (ignored if level not supplied). Given as a float between 0 and 1 (uses default from parameters if not supplied).***
 
-**Products**
+## Products
 Element| Attribute| comment
 --- | --- | ---
 `/god/products/product` | id | a unique name
