@@ -17,46 +17,63 @@ This xml determines object, station, and product (factory ware module) spawns at
 
 # Notes
 
-**Object**
-* id="unique_name"
+Objects
+Element| Attribute| comment
+--- | --- | ---
+`/god/objects/object` | id | a unique name
+`/god/objects/object/quota/quotas` | galaxy | total # to spawn
+`/god/objects/object/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
+`/god/objects/object/location` | galaxy>cluster>sector>zone | location to spawn object in
+`/god/objects/object/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
+`/god/objects/object/location/corerange` | min/max | ***need description***
+`/god/objects/object/location/region` | allowhazardous | if true, allows placement in a hazardous region
+`/god/products/object/position` | x="" y="" z="" | used if one wants to specify specific coordinates
+`/god/products/object/object` | macro | macro reference for object type, e.g. "wormhole_v1_macro"
 
-**Station**
-* id="unique_name"
-* owner="faction or player"
-* race="faction"
-* Situational
-  * type="headquarters, factory (used for factories _and_ defence stations), piratebase, tradingstation, shipyard (used for shipyards or wharfs)"
+Stations
+Element| Attribute| comment
+--- | --- | ---
+`/god/stations/station` | id | a unique name
+`/god/stations/station` | owner | faction or player
+`/god/stations/station` | race | faction
+`/god/stations/station` | type | factory
+`/god/stations/station/quota/quotas` | galaxy | total # to spawn
+`/god/stations/station/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
+`/god/stations/station/location` | galaxy>cluster>sector>zone | location to spawn object in
+`/god/stations/station/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
+`/god/stations/station/location/region` | corerange | min/max | ***need description***
+`/god/stations/station/location/region` | allowhazardous | if true, allows placement in a hazardous region
+`/god/stations/station/location/region` | allowgravidar | ***need description***
+`/god/stations/station/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
+`/god/stations/station/station` | macro | used in vanilla god.xml, used for some specific Xenon and Khaak spawns
+`/god/stations/station/station/select/level` | exact | ***need description***
+`/god/stations/station/station/select/level` | variation | ***need description***
 
-**Product**
-* id="unique_name"
-* owner="faction or player"
-* race="faction"
-* type="factory"
+Products
+Element| Attribute| comment
+--- | --- | ---
+`/god/products/product` | id | a unique name
+`/god/products/product` | owner | faction or player
+`/god/products/product` | race | faction
+`/god/products/product` | type | factory
+`/god/products/product/quota/quotas` | galaxy | total # to spawn
+`/god/products/product/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
+`/god/products/product/location` | galaxy>cluster>sector>zone | location to spawn object in
+`/god/products/product/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
+`/god/products/product/location/region` | ware | ***need description***
+`/god/products/product/location/region` | max | ***need description***
+`/god/products/product/location/economy` | min/max | ***need description***
+`/god/products/product/location/economy` | maxbound | ***need description***
+`/god/products/product/location/security` | min/max | ***need description***
+`/god/products/product/location/security` | maxbound | ***need description***
+`/god/products/product/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
+`/god/products/product/module/select` | ware | specify ware, e.g. "quantumtubes"
+`/god/products/product/module/select` | race | faction
 
-***
 
-**/location/**
-* class="galaxy>cluster>sector>zone" _(listed from general to specific)_
-* macro="e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#"
-* corerange - ***
-* allowhazardous - "" if true, allows placement in a hazardous region 
-* economy (used under /product/location)
-  * min/max="0.1-1" ***
-  * maxbound = "" ***
-* security (used under /product/location)
-  * min/max="0.1-1" ***
-  * maxbound = "" ***
 
-**/position/**
-* used if one wants to specify specific coordinates
-* x="", y="", z=""
 
-**/quotas/quota**
-* galaxy="total # to spawn"
-* sector/zone="out of the total to spawn, how many to spawn per sector/zone"
 
-**/object/object**
-* macro="wormhole_v1_macro"
 
 **/station/station** 
 
@@ -72,10 +89,6 @@ Child Elements
     * exact ="0-1"
   * variation - ***
     * exact = "#"
-
-**/product/module**
-* select
-  * ware="quantumtubes" race="faction"
 
 **Examples**
 ***
