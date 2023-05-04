@@ -15,7 +15,7 @@ This xml determines object, station, and product (production module) spawns at t
 
 ***
 # Defaults
-/stations/defaults - sets default station placement parameters
+`/stations/defaults` - sets default station placement parameters
 
 Element| Attribute| comment
 --- | --- | ---
