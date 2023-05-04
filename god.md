@@ -15,11 +15,24 @@ This xml determines object, station, and product (production module) spawns at t
 
 ***
 # Parameters
-/stations/defaults
+/stations/defaults - sets default station placement parameters
+
 Element| Attribute| comment
 --- | --- | ---
-/stations/defaults/location | newzonechance | per SirNukes (04/2020): " I tried adding 20 extra zones to each sector manually, to see if god would use them, but it is still complaining about not being able to place stations (actual placement count being unchanged)...okay, I figured it out:  when newzonechance triggers, it forces the station to use a new zone or completely fail, and has no fallback to use existing zones,
+/stations/defaults/location | newzonechance | 
+/stations/defaults/location | coreboundaryzoneheight | 
+
+Per SirNukes (04/2020): " I tried adding 20 extra zones to each sector manually, to see if god would use them, but it is still complaining about not being able to place stations (actual placement count being unchanged)...okay, I figured it out:  when newzonechance triggers, it forces the station to use a new zone or completely fail, and has no fallback to use existing zones,
 dropping newzonechance to 0 has things being placed now...because it couldn't place a new zone inside of [the] coreboundary" Per DeadAir (06/2020): "it will only put so many stations per zone, and every time it places a station it has a chance to create a new random zone in the sector (based on newzonechance). And it tries to limit where that new zone will be by the coreboundaryzoneheight and core range. If you set new zone chance too low, you may run into errors of god being unable to find a suitable location"
+
+Element| Attribute| comment
+--- | --- | ---
+/stations/defaults/location/corerange | max | 
+/stations/defaults/location/region| allowhazardous | allow placement in hazardous regions, default=false
+/stations/defaults/location/region| allowgravidar | ***allow radar use?***
+/stations/defaults/modules | production | ***impacts initial station module #?*** 
+/stations/defaults/modules | storage | ***impacts initial station storage #?*** 
+
 
 
 # Notes
