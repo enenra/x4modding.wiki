@@ -47,7 +47,7 @@ Element| Attribute| comment
 `/god/stations/station/position` | x="" y="" z="" | used if one wants to specify specific coordinates for the spawn
 `/god/stations/station/station` | macro | used in vanilla god.xml, used for some specific Xenon and Khaak spawns
 `/god/stations/station/station/select/level` | exact | ***need description***
-`/god/stations/station/station/select/level` | variation | ***need description***
+`/god/stations/station/station/select/variation` | exact | ***need description***
 
 Products
 Element| Attribute| comment
@@ -75,22 +75,8 @@ Element| Attribute| comment
 
 
 
-**/station/station** 
 
-Attribute
-* macro="xenon_small_station_01_macro" - in main god.xml, used for some specific Xenon and Khaak spawns
-
-Child Elements
-* select
-  * faction="faction"
-  * tags="e.g. [piratebase], [tradestation], [defence], [equipmentdock], [wharf]"
-* loadout
-  * level - ***
-    * exact ="0-1"
-  * variation - ***
-    * exact = "#"
-
-**Examples**
+# Examples
 ***
 
     <object id="tharkascascade_anomaly_01">
