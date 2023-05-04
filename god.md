@@ -45,7 +45,7 @@ Element| Attribute| comment
 `/god/objects/object/quota/quotas` | sector/zone | out of the total to spawn, how many per sector or zone
 `/god/objects/object/location` | galaxy>cluster>sector>zone | location to spawn object in
 `/god/objects/object/location` | macro | location macro; e.g. galaxy_name (i.e. xu_ep2_universe_macro), cluster_#, cluster_#_sector#, or zone#_cluster#_sector#
-`/god/objects/object/location/corerange` | min/max | ***need description***
+`/god/objects/object/location/corerange` | min/max | Location filter by the range to the sector core which is based on jumpgates and highways. 0 to 1 is within the core. Values exceeding 1 will place the object beyond the core boundary by that factor
 `/god/objects/object/location/region` | allowhazardous | if true, allows placement in a hazardous region
 `/god/products/object/position` | x="" y="" z="" | used if one wants to specify specific coordinates
 `/god/products/object/object` | macro | macro reference for object type, e.g. "wormhole_v1_macro"
