@@ -64,7 +64,7 @@ Element| Attribute| comment
 `/god/stations/station/location` | faction | faction
 `/god/stations/station/location` | relation | ***need description***
 `/god/stations/station/location` | comparison | ***need description***
-`/god/stations/station/location` | matchextension | if true, the god entry only puts stations in the sectors of the mod the god entry belongs to ***review description***
+`/god/stations/station/location` | matchextension | Only use locations for the corresponding extension (default is true - base game locations for base game god entries, locations defined in the same extension for god entries defined in an extension); if true, the god entry only puts stations in the sectors of the mod the god entry belongs to? ***review description***
 `/god/stations/station/location/region` | corerange | min/max | ***need description***
 `/god/stations/station/location/region` | allowhazardous | if true, allows placement in a hazardous region
 `/god/stations/station/location/region` | allowgravidar | Allow whether object can be placed within a gravidar limiting region but not necessarily at an effecting position. Defaults to the value defined in defaults/locations/region
