@@ -8,7 +8,7 @@ Element| Attribute| comment
 /ware | factoryname |
 /ware | group | 
 /ware | transport |
-/ware | volume | amount of space a 1 unit of that ware occupies in storage
+/ware | volume | amount of space 1 unit of that ware occupies in storage
 /ware | tags |
 /ware/price | min/average/max | minimum, average, and maximum selling prices
 /ware/production | time | how long each production cycle takes
